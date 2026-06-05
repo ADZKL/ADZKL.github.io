@@ -3,134 +3,257 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ADZKL Portfolio Website</title>
+    <title>Adetokunbo Dada - Portfolio</title>
     <style>
-        table, th, td {
-          border: 1px solid black;
-          border-collapse: collapse;
-          font-size: 18px;          
+        :root {
+            --primary-color: #2563eb;
+            --primary-dark: #1e40af;
+            --text-main: #334155;
+            --text-light: #64748b;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
         }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            color: var(--text-main);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Header Styling */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            background: var(--card-bg);
+            padding: 50px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        h1 {
+            color: var(--primary-dark);
+            font-size: 2.8rem;
+            margin: 0 0 10px 0;
+        }
+
+        .subtitle {
+            font-size: 1.25rem;
+            color: var(--text-light);
+            font-weight: 500;
+            margin-bottom: 25px;
+        }
+
+        .github-btn {
+            display: inline-block;
+            background-color: #24292e;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+
+        .github-btn:hover {
+            background-color: #000000;
+        }
+
+        /* Intro Text */
+        .intro-section {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 40px auto;
+        }
+
+        .intro-section h2 {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .intro-section p {
+            font-size: 1.1rem;
+            color: var(--text-main);
+        }
+
+        /* Table Container */
+        .table-responsive {
+            overflow-x: auto;
+            background: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            margin-bottom: 40px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 800px;
+        }
+
         th, td {
-            padding: 15px;
-        }        
-        tr:hover {background-color: #D6EEEE;} 
-        
-        th:nth-child(even),td:nth-child(even) {
-          background-color: #D6EEEE;
+            padding: 24px;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: var(--primary-dark);
+            color: white;
+            font-weight: 600;
+            font-size: 1.1rem;
+            letter-spacing: 0.5px;
+        }
+
+        th:first-child { width: 25%; }
+        th:nth-child(2) { width: 60%; }
+        th:last-child { width: 15%; text-align: center; }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:hover td {
+            background-color: #f1f5f9;
+        }
+
+        .project-title {
+            font-weight: 700;
+            color: var(--primary-dark);
+            font-size: 1.15rem;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        b {
+            color: var(--primary-dark);
+        }
+
+        /* View Buttons */
+        .btn-view {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .btn-view:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--text-light);
+            font-size: 1.1rem;
+            font-weight: 500;
         }
     </style>
 </head>
 <body>    
-      <blockquote align="center">  
-       <b align="center" style="color: #080eb1; font-size: 40px;">ADZKL</b> <br/>             
-       <b align="center"> Software & Machine Learning Engineer </b><br/>   
-        <a align="center"  href="https://github.com/ADZKL"  target="_blank"> View GitHub Profile</a> 
-        <br/>          
-    </blockquote>
-    <h1 align ="center" style="font-size: 30px; color: #080eb1;">Welcome to My Portfolio Website!</h1>  
-   
-    <blockquote>
-        <p style="font-size: 20px;">The website presents an overview of some of the machine learning models, 
-        data analytics tools, and software engineering systems that I have worked on. It is a work in
-        progress and covers applications of machine learning and concurrent programming 
-        in various domains. The website is currently under construction and more 
-        projects will be added in the future. Please feel free to explore and get in touch with
-        me for any further information!</p>
-    </blockquote>
-    
-    <table style="width:100%">
-        <tr>
-            <th style="width: auto; color: #080eb1;"><b>Project Name</b></th>
-            <th style="width: 70%; color: #080eb1;"><b>Short Description</b></th> 
-            <th style="width: 13%; color: #080eb1;"><b>View Project</b></th>             
-        </tr>
+    <div class="container">
         
-        <tr>
-            <td>Brain Tumour Detection with XAI</td>
-            <td> 
-            <ul>
-                <li>
-                    <b>Goal:</b> To develop a deep learning model for detecting brain tumours from medical imagery, enhanced with Explainable AI (XAI) for clinical interpretability.
-                </li>
-                <li>
-                    <b>Solution:</b> Developed a Convolutional Neural Network (CNN) to classify MRI scans and integrated XAI techniques to highlight the regions of the brain driving the model's predictions.
-                </li>
-                <li>
-                    <b>Expected Outcome:</b> An accurate diagnostic support tool that builds trust with healthcare professionals by providing transparent and interpretable results.
-                </li>
-                <li> 
-                    <b>Tools & Technologies:</b> Python, TensorFlow, Keras, OpenCV, SHAP, Grad-CAM, Pandas, NumPy, Matplotlib.    
-                </li>
-            </ul>
-            </td> 
-            <td><a href="https://github.com/ADZKL/Brain-Tumour-Detection-with-XAI" target="_blank">View</a></td>             
-        </tr>  
+        <header>  
+            <h1>Adetokunbo Dada</h1>             
+            <div class="subtitle">BSc (Hons), Computer Science</div>   
+            <a class="github-btn" href="https://github.com/ADZKL" target="_blank">View GitHub Profile</a> 
+        </header>
 
-        <tr>
-            <td>Detection of Diabetic Retinopathy</td>
-            <td> 
-            <ul>
-                <li>
-                    <b>Goal:</b> To address the challenge of diagnosing diabetic retinopathy early by automatically classifying the severity of the disease from retinal fundus images.
-                </li>
-                <li>
-                    <b>Solution:</b> Built and trained a deep learning computer vision model using Python to detect lesions and vascular abnormalities associated with diabetic retinopathy.
-                </li>
-                <li>
-                    <b>Expected Outcome:</b> A scalable screening tool that assists ophthalmologists in preventing vision loss through early and automated disease detection.
-                </li>
-                <li> 
-                    <b>Tools & Technologies:</b> Python, PyTorch, scikit-learn, OpenCV, CNNs, Pandas, NumPy, seaborn, Matplotlib.    
-                </li>
-            </ul>
-            </td> 
-            <td><a href="https://github.com/ADZKL/Detection-of-Diabetic-Retinpathy" target="_blank">View</a></td>             
-        </tr>              
+        <section class="intro-section">
+            <h2>Welcome to My Portfolio Website!</h2>  
+            <p>This website presents an overview of some of the machine learning models, data analytics tools, and software engineering systems that I have worked on. It is a work in progress and covers applications of machine learning and concurrent programming in various domains. Please feel free to explore and get in touch with me for any further information!</p>
+        </section>
+        
+        <div class="table-responsive">
+            <table>
+                <tr>
+                    <th>Project Name</th>
+                    <th>Short Description</th> 
+                    <th>View Project</th>             
+                </tr>
+                
+                <tr>
+                    <td class="project-title">Brain Tumour Detection with XAI</td>
+                    <td> 
+                    <ul>
+                        <li><b>Goal:</b> To develop a deep learning model for detecting brain tumours from medical imagery, enhanced with Explainable AI (XAI) for clinical interpretability.</li>
+                        <li><b>Solution:</b> Developed a Convolutional Neural Network (CNN) to classify MRI scans and integrated XAI techniques to highlight the regions of the brain driving the model's predictions.</li>
+                        <li><b>Expected Outcome:</b> An accurate diagnostic support tool that builds trust with healthcare professionals by providing transparent and interpretable results.</li>
+                        <li><b>Tools & Technologies:</b> Python, TensorFlow, Keras, OpenCV, SHAP, Grad-CAM, Pandas, NumPy, Matplotlib.</li>
+                    </ul>
+                    </td> 
+                    <td style="text-align: center;"><a class="btn-view" href="https://github.com/ADZKL/Brain-Tumour-Detection-with-XAI" target="_blank">View</a></td>             
+                </tr>  
 
-        <tr>
-            <td>Prediction of Weather Patterns on Mars</td>
-            <td> 
-            <ul>
-                <li>
-                    <b>Goal:</b> To analyze and forecast Martian atmospheric conditions using meteorological data collected from planetary rovers and landers.
-                </li>
-                <li>
-                    <b>Solution:</b> Developed data pipelines for exploratory data analysis (EDA) and deployed time-series forecasting models to predict temperature, wind speed, and atmospheric pressure.
-                </li>
-                <li>
-                    <b>Expected Outcome:</b> Reliable predictive models that enhance our understanding of Martian weather systems to support future space exploration missions.
-                </li>
-                <li> 
-                    <b>Tools & Technologies:</b> Python, Pandas, NumPy, scikit-learn, ARIMA, Prophet, Plotly, seaborn, Matplotlib.   
-                </li>
-            </ul>
-            </td> 
-            <td><a href="https://github.com/ADZKL/Prediction-of-Weather-Patterns-on-Mars" target="_blank">View</a></td>             
-        </tr>        
+                <tr>
+                    <td class="project-title">Detection of Diabetic Retinopathy</td>
+                    <td> 
+                    <ul>
+                        <li><b>Goal:</b> To address the challenge of diagnosing diabetic retinopathy early by automatically classifying the severity of the disease from retinal fundus images.</li>
+                        <li><b>Solution:</b> Built and trained a deep learning computer vision model using Python to detect lesions and vascular abnormalities associated with diabetic retinopathy.</li>
+                        <li><b>Expected Outcome:</b> A scalable screening tool that assists ophthalmologists in preventing vision loss through early and automated disease detection.</li>
+                        <li><b>Tools & Technologies:</b> Python, PyTorch, scikit-learn, OpenCV, CNNs, Pandas, NumPy, seaborn, Matplotlib.</li>
+                    </ul>
+                    </td> 
+                    <td style="text-align: center;"><a class="btn-view" href="https://github.com/ADZKL/Detection-of-Diabetic-Retinpathy" target="_blank">View</a></td>             
+                </tr>              
 
-        <tr>
-            <td>Betty's Cafe Concurrent System</td>
-            <td> 
-            <ul>
-                <li>
-                    <b>Goal:</b> To simulate the operations of a busy cafe to demonstrate multithreading, concurrent programming, and resource synchronization.
-                </li>
-                <li>
-                    <b>Solution:</b> Implemented a highly concurrent system simulating customers, baristas, and order queues, utilizing thread-safe operations to prevent race conditions and deadlocks.
-                </li>
-                <li>
-                    <b>Expected Outcome:</b> A robust, deadlock-free multithreaded simulation that efficiently processes concurrent orders in a shared-resource environment.
-                </li>
-                <li> 
-                    <b>Tools & Technologies:</b> Java / C++, Multithreading, Concurrency, Mutexes, Semaphores, Object-Oriented Programming (OOP).   
-                </li>
-            </ul>
-            </td> 
-            <td><a href="https://github.com/ADZKL/BettysCafeConcurrentSystem" target="_blank">View</a></td>             
-        </tr>       
+                <tr>
+                    <td class="project-title">Prediction of Weather Patterns on Mars</td>
+                    <td> 
+                    <ul>
+                        <li><b>Goal:</b> To analyze and forecast Martian atmospheric conditions using meteorological data collected from planetary rovers and landers.</li>
+                        <li><b>Solution:</b> Developed data pipelines for exploratory data analysis (EDA) and deployed time-series forecasting models to predict temperature, wind speed, and atmospheric pressure.</li>
+                        <li><b>Expected Outcome:</b> Reliable predictive models that enhance our understanding of Martian weather systems to support future space exploration missions.</li>
+                        <li><b>Tools & Technologies:</b> Python, Pandas, NumPy, scikit-learn, ARIMA, Prophet, Plotly, seaborn, Matplotlib.</li>
+                    </ul>
+                    </td> 
+                    <td style="text-align: center;"><a class="btn-view" href="https://github.com/ADZKL/Prediction-of-Weather-Patterns-on-Mars" target="_blank">View</a></td>             
+                </tr>        
 
-    </table>    
-    <hr size="10%" width="100%"/>
-    <p><h1>Thank you for visiting my portfolio website!</h1></p>  
+                <tr>
+                    <td class="project-title">Betty's Cafe Concurrent System</td>
+                    <td> 
+                    <ul>
+                        <li><b>Goal:</b> To simulate the operations of a busy cafe to demonstrate multithreading, concurrent programming, and resource synchronization.</li>
+                        <li><b>Solution:</b> Implemented a highly concurrent system simulating customers, baristas, and order queues, utilizing thread-safe operations to prevent race conditions and deadlocks.</li>
+                        <li><b>Expected Outcome:</b> A robust, deadlock-free multithreaded simulation that efficiently processes concurrent orders in a shared-resource environment.</li>
+                        <li><b>Tools & Technologies:</b> Java / C++, Multithreading, Concurrency, Mutexes, Semaphores, Object-Oriented Programming (OOP).</li>
+                    </ul>
+                    </td> 
+                    <td style="text-align: center;"><a class="btn-view" href="https://github.com/ADZKL/BettysCafeConcurrentSystem" target="_blank">View</a></td>             
+                </tr>       
+            </table>   
+        </div> 
+
+        <footer>
+            <p>Thank you for visiting my portfolio website!</p>
+        </footer>
+
+    </div> 
 </body>
 </html>
